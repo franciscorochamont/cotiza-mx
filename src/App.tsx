@@ -1,11 +1,12 @@
+import Header from "./components/Header";
 
 function App() {
 
-  return (
-    <h1 className="text-amber-100">
-        Hola Mundo
-    </h1>
-  )
+    return (
+        <div className="min-h-dvh">
+            <Header />
+        </div>
+    )
 }
 
 export default App
