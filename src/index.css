@@ -9,4 +9,14 @@
     @apply max-w-4xl w-full mx-auto px-4 sm:px-6;
 }
 
+@utility form-input {
+    @apply border border-blue-800 rounded-md w-full p-1
+}
 
+@utility form-label {
+    @apply text-sm font-semibold
+}
+
+@utility form-input-date {
+    @apply w-full border border-blue-800 rounded-md p-2
+}
