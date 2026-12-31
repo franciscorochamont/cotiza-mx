@@ -3,7 +3,7 @@ import { Printer } from "lucide-react";
 export default function Header() {
     return (
         <header className="bg-white print:hidden">
-            <div className="flex items-center justify-between p-5">
+            <div className="app-container flex items-center justify-between py-5">
                 <div className="flex items-center gap-2">
                     <div className="bg-blue-500 w-10 h-10 rounded-t-xl rounded-br-xl
                             flex items-center justify-center text-white text-2xl font-bold"

@@ -1,10 +1,19 @@
+import type { ChangeEvent } from "react";
+import type { ContactData } from "../types";
 
 type ContactFormProps = {
     title: 'Emisor' | 'Cliente';
     id: string;
+    value: ContactData
+    onFieldChange: (field: keyof ContactData, value: string) => void;
 }
 
-export default function ContactForm({ title, id } : ContactFormProps) {
+export default function ContactForm({ title, id, value,onFieldChange } : ContactFormProps) {
+
+    const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
+        onFieldChange(e.target.name as keyof ContactData, e.target.value)
+    }
+
     return (
         <fieldset
             className="grid grid-cols-1 md:grid-cols-2 gap-2
@@ -26,7 +35,10 @@ export default function ContactForm({ title, id } : ContactFormProps) {
                 <input
                     type="text"
                     id={`${id}-name`}
+                    name="name"
                     className="form-input"
+                    onChange={handleChange}
+                    value={value.name}
                 />
             </div>
             <div className="flex flex-col gap-1">
@@ -39,7 +51,10 @@ export default function ContactForm({ title, id } : ContactFormProps) {
                 <input
                     type="text"
                     id={`${id}-rfc`}
+                    name="rfc"
                     className="form-input"
+                    onChange={handleChange}
+                    value={value.rfc}
                 />
             </div>
             <div className="flex flex-col gap-1">
@@ -52,7 +67,10 @@ export default function ContactForm({ title, id } : ContactFormProps) {
                 <input
                     type="email"
                     id={`${id}-email`}
+                    name="email"
                     className="form-input"
+                    onChange={handleChange}
+                    value={value.email}
                 />
             </div>
             <div className="flex flex-col gap-1">
@@ -65,7 +83,10 @@ export default function ContactForm({ title, id } : ContactFormProps) {
                 <input
                     type="tel"
                     id={`${id}-phone`}
+                    name="phone"
                     className="form-input"
+                    onChange={handleChange}
+                    value={value.phone}
                 />
             </div>
             <div className="flex flex-col gap-1 col-span-full">
@@ -78,7 +99,10 @@ export default function ContactForm({ title, id } : ContactFormProps) {
                 <input
                     type="text"
                     id={`${id}-address`}
+                    name="address"
                     className="form-input"
+                    onChange={handleChange}
+                    value={value.address}
                 />
             </div>
         </fieldset>
