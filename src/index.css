@@ -6,7 +6,15 @@
 }
 
 @utility app-container {
-    @apply max-w-4xl w-full mx-auto px-4 sm:px-6;
+    @apply max-w-6xl w-full mx-auto px-4 md:px-6;
+}
+
+@utility title-app {
+    @apply font-space-grotesk text-lg text-blue-500
+}
+
+@utility subtitle-app {
+    @apply font-space-grotesk text-lg text-gray-500
 }
 
 @utility form-input {
@@ -19,4 +27,24 @@
 
 @utility form-input-date {
     @apply w-full border border-blue-800 rounded-md p-2
+}
+
+@utility preview-date {
+    @apply text-xs text-gray-500
+}
+
+@utility info-title-issue {
+    @apply text-sm text-blue-500 
+}
+
+@utility info-subtitle-issue {
+    @apply text-xs text-gray-600 
+}
+
+@utility table-header {
+    @apply text-xs text-gray-600 p-2
+}
+
+@utility table-cell {
+    @apply text-sm text-gray-800 p-2
 }
